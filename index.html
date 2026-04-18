@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, viewport-fit=cover"
+    />
+    <title>Tisssue | Pull One Tissue</title>
+    <meta
+      name="description"
+      content="Tisssue 3D 主页：抽一张纸，查看隐私政策与条款摘要。"
+    />
+    <meta name="theme-color" content="#f4ecdf" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="hero-copy" aria-label="主页介绍">
+        <p class="eyebrow">tisssue.com</p>
+        <h1>Pull A Tissue</h1>
+        <p class="subtitle">
+          向上拖拽纸巾，抽出一张“政策纸”：隐私政策、服务条款和联系方式都在这张纸上。
+        </p>
+        <div class="actions">
+          <a href="#policy" class="action action-ghost">查看政策摘要</a>
+          <a href="/play" class="action action-solid">进入游戏</a>
+        </div>
+      </section>
+
+      <section class="scene-wrap" aria-label="3D 抽纸盒演示">
+        <div id="scene" class="scene" role="img" aria-label="3D 抽纸盒"></div>
+        <p id="pullHint" class="pull-hint">拖拽纸巾向上抽出</p>
+      </section>
+    </main>
+
+    <section id="policy" class="policy-grid" aria-label="政策摘要">
+      <article class="policy-card">
+        <h2>隐私政策</h2>
+        <p>我们仅收集运行服务所需的最小数据，默认不出售个人信息。</p>
+      </article>
+      <article class="policy-card">
+        <h2>服务条款</h2>
+        <p>继续使用即表示你同意平台条款，未成年人请在监护人指导下使用。</p>
+      </article>
+      <article class="policy-card">
+        <h2>联系我们</h2>
+        <p>邮箱：privacy@tisssue.com</p>
+      </article>
+    </section>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
